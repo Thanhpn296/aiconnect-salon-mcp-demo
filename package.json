@@ -1,0 +1,29 @@
+{
+  "name": "aiconnect-salon-mcp-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-API-bill SMB Salon & Service Operations Assistant powered by TensorPass AI Connect (BYOAI) + a Streamable HTTP MCP Server with deterministic booking guardrails.",
+  "scripts": {
+    "dev:mcp": "node server/mcp-server.mjs",
+    "dev:web": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "test:mcp": "node server/test-mcp.mjs"
+  },
+  "dependencies": {
+    "@tensorpass/aiconnect": "^0.1.30",
+    "@tensorpass/aiconnect-react": "^0.1.30",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
